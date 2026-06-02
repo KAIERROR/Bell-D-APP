@@ -3,3 +3,23 @@ dist/
 .DS_Store
 Thumbs.db
 *.log
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+ios/.symlinks/
+android/.gradle/
+android/local.properties
+android/captures/
+android/build/
+.idea/
+*.iml
+
+# React app artifacts (now under react-app/)
+react-app/node_modules/
+react-app/dist/
